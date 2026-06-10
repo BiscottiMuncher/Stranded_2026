@@ -1,0 +1,10 @@
+Alcubierre FTL Drive Firmware
+	release 0.8.2 preview
+
+CHANGE LOG
+	- [FIXED] (or so we think) muon float values in Infintie Improbability Drive
+		- bin/IID.bin should be ready for use :D
+	- [FIXED] brownian motion generator seal check valve (NEVER LET XeF6 exceed 348 Kelvin)
+		- [ADDED] Logging for brownian motion generator seal check valve, see logs/bmgscv
+	- [BUG] currently unresolved, Quantum slip drove faults out if magnetic field input is incorrect
+		- Marvin was the last one who knew the proper field readings for regular jumps
